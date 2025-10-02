@@ -12,102 +12,80 @@ import {
 } from "react-icons/ri";
 
 const Services = () => {
-  const allServices = [
+  const services = [
     {
-      id: 1,
-      name: "Residential Electrical Services",
-      no: "01",
-      icon: <RiHomeLine />,
-      details:
-        "Safe and reliable electrical solutions for your home, including wiring, lighting, panel upgrades, and repairs.",
+      icon: <RiHomeLine size={40} />,
+      title: "General Handyman & Home Services",
+      description:
+        "Tackle those small jobs before they become big problems. From drywall repairs and door installs to plumbing and fixture upgrades, we take care of the details so your home stays in top shape.",
     },
     {
-      id: 2,
-      name: "Commercial Electrical Services",
-      no: "02",
-      icon: <RiBuilding2Line />,
-      details:
-        "Professional electrical services for offices, shops, and businesses—ensuring efficiency, compliance, and safety.",
+      icon: <RiLightbulbFlashLine size={40} />,
+      title: "Kitchen & Bath Remodels",
+      description:
+        "Transform outdated kitchens and bathrooms into beautiful, functional spaces. Custom cabinetry, countertops, plumbing, and finishes—done with quality you’ll love for years to come.",
     },
     {
-      id: 3,
-      name: "Electrical Maintenance & Repairs",
-      no: "03",
-      icon: <RiToolsLine />,
-      details:
-        "From minor fixes to preventive maintenance, our team keeps your systems running smoothly and safely.",
+      icon: <RiPaintBrushLine size={40} />,
+      title: "Tile Work & Flooring",
+      description:
+        "Refresh your home with new tile, luxury vinyl planks, or refinished wood floors. Durable, stylish, and installed to last.gutter cleaning, seasonal inspections, and winter prep.",
     },
     {
-      id: 4,
-      name: "Lighting Installation & Upgrades",
-      no: "04",
-      icon: <RiLightbulbFlashLine />,
-      details:
-        "Modern lighting solutions, including LED upgrades, outdoor lighting, and custom installations to brighten any space.",
+      icon: <RiBuilding2Line size={40} />,
+      title: "Pergolas & Outdoor Living Spaces",
+      description:
+        "Upgrade your backyard with custom pergolas, patios, or outdoor structures—perfect for relaxing or entertaining. Built strong, built to impress with gutter cleaning, seasonal inspections.",
+    },
+    {
+      icon: <RiToolsLine size={40} />,
+      title: "Deck Building & Refinishing",
+      description:
+        "Bring new life to your deck with repairs, resurfacing, staining, or full rebuilds. Safe, sturdy, and ready for summer gatherings with gutter cleaning, seasonal inspections, and winter prep.",
+    },
+    {
+      icon: <RiWebhookLine size={40} />,
+      title: "Seasonal Home Maintenance",
+      description:
+        "Protect your home year-round with gutter cleaning, seasonal inspections, and winter prep. Prevent costly damage and keep everything running smoothly.",
     },
   ];
 
   return (
-    <section id="services" className="py-14">
-      <div className="text-center  p-4">
-        <h1 className="font-bold pb-8 text-[#c00838] text-center text-4xl">
-          Our Step-by-Step Project Process
-        </h1>
-        <p className="text-[18px] text-black">
-          At Hopwood Electrical, we make your experience smooth and stress-free
-          from start to finish. <br></br> Our expert team carefully manages
-          every stage, focusing on safety, quality, and your satisfaction
-        </p>
-      </div>
-      <div className="grid grid-cols-1 lg:grid-cols-4 gap-4 mr-6">
-        {allServices.map((service) => (
-          <motion.div
-            key={service.id}
-            className="bg-[#c8c1bc] rounded-md p-4 lg:w-96 m-6"
-            initial={{ opacity: 0, y: 50 }}
-            whileInView={{ opacity: 1, y: 0 }}
-            transition={{ duration: 0.8 }}
-            viewport={{ once: true, amount: 0.3 }}
-          >
+    <section className="py-16  text-white  relative overflow-hidden">
+      <div className="absolute inset-0 bg-gradient-to-b  to-transparent pointer-events-none"></div>
+      <div className="max-w-7xl mx-auto px-6 relative z-10">
+        {/* Section Header */}
+        <div className="text-center mb-12">
+          <h2 className="text-3xl font-bold md:text-4xl text-black">
+            We Offer a Wide Variety of Services
+          </h2>
+          <p className="mt-3 text-black">
+            From quick fixes to big upgrades, we handle it all—so you can enjoy
+            your home without the stress of unfinished projects.
+          </p>
+          <div className="mt-4 border-b-2 border-gray-400 w-24 mx-auto"></div>
+        </div>
+
+        {/* Cards */}
+        <div className="grid gap-8 sm:grid-cols-2 lg:grid-cols-3">
+          {services.map((service, index) => (
             <motion.div
-              className="p-4"
-              initial="hidden"
-              whileInView="visible"
-              viewport={{ once: true, amount: 0.3 }}
-              variants={{
-                visible: {
-                  transition: {
-                    staggerChildren: 0.4,
-                  },
-                },
-              }}
+              key={index}
+              whileHover={{ scale: 1.05 }}
+              className="bg-[#336da3] backdrop-blur-sm border border-gray-600 rounded-lg shadow-lg p-6 flex flex-col items-center text-center transition-all duration-300"
             >
-              <motion.h1
-                className="font-bold flex  rounded-md gap-2 pb-2 pt-2 text-[20px] lg:text-[28px] items-center"
-                variants={{
-                  hidden: { opacity: 0, x: -50 },
-                  visible: { opacity: 1, x: 0 },
-                }}
-                transition={{ duration: 0.7 }}
-              >
-                <span className="text-[#c00838] p-2 rounded-md">
-                  {service.icon}
-                </span>
-                {service.name}
-              </motion.h1>
-              <motion.h2
-                className="text-[18px] pt-4 pb-6"
-                variants={{
-                  hidden: { opacity: 0, y: 50 },
-                  visible: { opacity: 1, y: 0 },
-                }}
-                transition={{ duration: 0.5 }}
-              >
-                {service.details}
-              </motion.h2>
+              <div className="text-white mb-4">{service.icon}</div>
+              <h3 className="text-2xl font-bold mb-3">{service.title}</h3>
+              <p className="text-gray-300 text-lg mb-6">
+                {service.description}
+              </p>
+              <button className="px-5 py-2 bg-gradient-to-r from-[#0e2f4d] to-[#0e2f4d] text-white font-semibold rounded-md hover:opacity-90 transition-all">
+                Learn more
+              </button>
             </motion.div>
-          </motion.div>
-        ))}
+          ))}
+        </div>
       </div>
     </section>
   );

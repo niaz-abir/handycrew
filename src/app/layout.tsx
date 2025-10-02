@@ -12,7 +12,7 @@ const poppins = Poppins({
 });
 
 export const metadata: Metadata = {
-  title: "Hopwood Electric",
+  title: "Handycrew",
   description: "Smart electronic services you can trust.",
 };
 
@@ -25,7 +25,7 @@ export default function RootLayout({
     <html lang="en">
       <head>
         <link rel="icon" href="/favicon.ico" />
-        <title>Hopwood Electric</title>
+        <title>Handycrew</title>
         <meta
           name="description"
           content="Smart electronic services you can trust."

@@ -63,7 +63,7 @@ const Faq = () => {
           variants={containerVariants}
         >
           <motion.h2
-            className="text-4xl text-[#c00838] font-semibold sm:text-4xl text-center"
+            className="text-4xl text-[#336da3] font-semibold sm:text-4xl text-center"
             variants={fadeUpVariants}
           >
             Frequently Asked Questions
@@ -80,7 +80,7 @@ const Faq = () => {
             {faqs.map((faq, index) => (
               <motion.details
                 key={index}
-                className="w-full border-2 border-[#c8c1bc] rounded-lg"
+                className="w-full border-2 border-[#4e79a1] rounded-lg"
                 variants={fadeUpVariants}
               >
                 <summary className="px-4 text-2xl py-6 cursor-pointer focus:outline-none focus-visible:dark:ring-violet-600">

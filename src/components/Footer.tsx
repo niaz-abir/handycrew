@@ -13,16 +13,16 @@ const Footer = () => {
       whileInView={{ opacity: 1, y: 0 }}
       transition={{ duration: 0.7 }}
       viewport={{ once: true, amount: 0.3 }}
-      className="mt-24 pb-6 bg-[#d4cac4] shadow-md shadow-[#b1aa9c] "
+      className="mt-24 mr-4 pb-6 bg-[#1C5D99] shadow-md shadow-[#b1aa9c] "
     >
-      <footer className="footer text-black p-10">
+      <footer className="footer text-white p-10">
         {/* Company Intro */}
         <div>
           <h1 className="text-[25px] font-bold">"Powering Innovation,</h1>
           <h1 className="text-[25px] font-bold">
             Delivering Reliable Solutions"
           </h1>
-          <button className="p-4 mt-4 pl-2 bg-gradient-to-r text-white from-[#c00838] to-[#d21c4c] border-none rounded-md text-[18px]  font-bold transition-all duration-300">
+          <button className="p-4 mt-4 pl-2 bg-gradient-to-r from-[#0e2f4d] to-[#0e2f4d] text-white border-none rounded-md text-[18px]  font-bold transition-all duration-300">
             <Link href="contact-us" className="pt-2">
               Let's Connect
             </Link>
@@ -31,18 +31,20 @@ const Footer = () => {
 
         {/* Services Section */}
         <nav className="font-semibold text-[16px]">
-          <h6 className="font-bold text-black text-[18px]">Our Services</h6>
-          <a className="link link-hover text-black">Electrical Installation</a>
-          <a className="link link-hover text-black">Repair & Maintenance</a>
-          <a className="link link-hover text-black">Smart Home Setup</a>
-          <a className="link link-hover text-black">Energy Saving Solutions</a>
+          <h6 className="font-bold text-white text-[18px]">Our Services</h6>
+          <a className="link link-hover text-white">Plumbing Repairs</a>
+          <a className="link link-hover text-white">Electrical Fixes</a>
+          <a className="link link-hover text-white">Carpentry & Woodwork</a>
+          <a className="link link-hover text-white">Painting & Finishing</a>
+          <a className="link link-hover text-white">Furniture Assembly</a>
+          <a className="link link-hover text-white">Appliance Installation</a>
         </nav>
 
         {/* Company Section */}
-        <nav className="font-semibold text-[16px] text-black">
-          <h6 className="font-bold text-black text-[18px]">Company</h6>
+        <nav className="font-semibold text-[16px] text-white">
+          <h6 className="font-bold text-white text-[18px]">Company</h6>
           <a className="link link-hover">About Us</a>
-          <a className="link link-hover">Projects</a>
+          <a className="link link-hover">works</a>
           <a className="link link-hover">Contact</a>
         </nav>
 
@@ -56,25 +58,14 @@ const Footer = () => {
           <h6 className="font-semibold text-[16px] pt-2">Phone:</h6>
           <p className="text-[18px]">+1 (425) 468-993</p>
           <h6 className="font-semibold text-[16px] pt-2">Email:</h6>
-          <p className="text-[18px]">support@hopwoodelectrical.com</p>
+          <p className="text-[18px]">support@handycrew55.com</p>
         </nav>
       </footer>
 
       {/* Bottom Bar */}
       <div className="flex justify-between p-2 mt-4">
         <div>
-          <h4>© 2024 Hopwood Electrical. All Rights Reserved.</h4>
-        </div>
-        <div className="flex gap-2">
-          <Link href="https://www.facebook.com/">
-            <FaFacebookSquare className="text-3xl" />
-          </Link>
-          <Link href="http://instagram.com/">
-            <FaInstagram className="text-3xl" />
-          </Link>
-          <Link href="http://linkedin.com/">
-            <FaLinkedin className="text-3xl" />
-          </Link>
+          <h4 className="text-white">© 2024 Handycrew. All Rights Reserved.</h4>
         </div>
       </div>
     </motion.div>

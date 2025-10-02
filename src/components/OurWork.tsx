@@ -3,18 +3,18 @@ import Image from "next/image";
 import { RiHomeLine } from "react-icons/ri";
 import { MdOutlineMapsHomeWork } from "react-icons/md";
 import { motion } from "framer-motion";
-import image1 from "../../public/images/work (1).jpeg";
-import image2 from "../../public/images/work (1).jpg";
-import image3 from "../../public/images/work (2).jpeg";
-import image4 from "../../public/images/work (2).jpeg";
-import image5 from "../../public/images/work (3).jpeg";
-import image6 from "../../public/images/work (3).jpeg";
+import image1 from "../../public/images/handyman (2).jpg";
+import image2 from "../../public/images/handyman (3).jpg";
+import image3 from "../../public/images/handyman (1).jpg";
+import image4 from "../../public/images/handyman (4).jpg";
+import image5 from "../../public/images/handyman (5).jpg";
+import image6 from "../../public/images/handyman (6).jpg";
 
 const OurWork = () => {
   const allWork = [
     {
       id: 1,
-      name: "Modern Real Estate",
+      name: "QuickFix Solutions",
       no: "01",
       icon: <RiHomeLine />,
       details:
@@ -23,7 +23,7 @@ const OurWork = () => {
     },
     {
       id: 2,
-      name: "Luxury Apartments",
+      name: "HandyPro Services",
       no: "02",
       icon: <RiHomeLine />,
       details:
@@ -32,7 +32,7 @@ const OurWork = () => {
     },
     {
       id: 3,
-      name: "Rental Hub",
+      name: "FixIt Crew",
       no: "03",
       icon: <RiHomeLine />,
       details:
@@ -41,7 +41,7 @@ const OurWork = () => {
     },
     {
       id: 4,
-      name: "Commercial Listings",
+      name: "HomeAid Experts",
       no: "04",
       icon: <RiHomeLine />,
       details:
@@ -50,7 +50,7 @@ const OurWork = () => {
     },
     {
       id: 5,
-      name: "Home Decor Ideas",
+      name: "TaskMaster Handyman",
       no: "05",
       icon: <RiHomeLine />,
       details:
@@ -59,7 +59,7 @@ const OurWork = () => {
     },
     {
       id: 6,
-      name: "Agent Portfolio",
+      name: "RepairMate Services",
       no: "06",
       icon: <RiHomeLine />,
       details:
@@ -82,7 +82,7 @@ const OurWork = () => {
   return (
     <section id="activities" className="py-14">
       <div className="mx-auto px-4 sm:px-6 lg:px-8">
-        <h1 className="font-bold pb-8 text-[#c00838] text-center text-4xl">
+        <h1 className="font-bold pb-8 text-[#336da3] text-center text-4xl">
           Our Work in Action
         </h1>
         <p className="text-[18px] text-black text-center">
@@ -108,7 +108,7 @@ const OurWork = () => {
                 />
               </div>
               <motion.div className="p-8" variants={textVariants}>
-                <h3 className="text-2xl flex gap-4 items-center font-semibold text-[#c00838] mb-1">
+                <h3 className="text-2xl flex gap-4 items-center font-semibold text-[#336da3] mb-1">
                   <MdOutlineMapsHomeWork /> {work.name}
                 </h3>
                 <p className="text-lg">{work.details}</p>
