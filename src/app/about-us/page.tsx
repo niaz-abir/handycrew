@@ -20,7 +20,10 @@ const AboutUs = () => {
           professionals is dedicate to crafting clothing that not only looks
           great but feels exceptional. Whether you seek custom designs or
           premium ready-to-wear pieces, we aim to elevate your wardrobe and
-          reflect your individuality.
+          reflect your individuality.rofessionals is dedicate to crafting
+          clothing that not only looks great but feels exceptional. Whether you
+          seek custom designs or premium ready-to-wear pieces, we aim to elevate
+          your wardrobe and reflect your individuality.
         </p>
         <p className="lg:text-[1.25rem] text-[1rem]  p-4 leading-relaxed text-foreground/80">
           From exceptional materials to a seamless shopping experience, we are

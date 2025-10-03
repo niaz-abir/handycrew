@@ -42,7 +42,7 @@ const Navbar = () => {
             <ul className="font-medium flex flex-col mr-2 lg:mr-8 p-4 md:p-0 mt-4 rounded-lg md:flex-row md:space-x-8 rtl:space-x-reverse md:mt-0 md:border-0 text-black  ">
               <li>
                 <a className="lg:block hidden py-2 px-3 text-[20px]  lg:w-full text-white   rounded md:border-0">
-                  Address: 3757 N High St. Columbus, OH 3214
+                  Address: 37576 N High St. Columbus, OH 3214
                 </a>
               </li>
               <li>
